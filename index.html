@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover Uzbekistan — A luxury Silk Road travel journal and bespoke journey planner exploring Samarkand, Bukhara, Khiva, Tashkent, Khorezm, alpine valleys, culture, and cuisine." />
+  <title>Discover Uzbekistan — Luxury Silk Road Travel &amp; Heritage</title>
+
+  <!-- Google Fonts: Luxury Editorial Serif + Modern Sans + Monumental Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Silk Road Accent Bar -->
+  <div class="top-atelier-bar">
+    <div class="container top-atelier-inner">
+      <span class="atelier-note" data-i18n="topbar.note">CURATED SILK ROAD EXPEDITIONS • SAMARKAND • BUKHARA • KHIVA • TASHKENT</span>
+      <div class="atelier-meta">
+        <span data-i18n="topbar.season">PRIME SEASON: MARCH – NOVEMBER</span>
+        <span class="dot-sep">•</span>
+        <span>+998 (71) 200-88-99</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Discover Uzbekistan Home">
+        <svg class="brand-emblem" viewBox="0 0 48 48" width="38" height="38" aria-hidden="true">
+          <polygon points="24,2 40,8 46,24 40,40 24,46 8,40 2,24 8,8" fill="none" stroke="currentColor" stroke-width="1.8" />
+          <polygon points="24,7 36,12 41,24 36,36 24,41 12,36 7,24 12,12" fill="none" stroke="#16A3B0" stroke-width="1.4" />
+          <circle cx="24" cy="24" r="5" fill="#C59B47" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">UZBEKISTAN</span>
+          <span class="brand-sub" data-i18n="brand.sub">SILK ROAD ATELIER</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-i18n="nav.about">About</a></li>
+          <li><a href="#destinations" class="nav-link" data-i18n="nav.destinations">Destinations</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">
+              <span data-i18n="nav.cities">Royal Cities</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="#samarkand" data-i18n="nav.samarkand">Samarkand</a></li>
+              <li><a href="#bukhara" data-i18n="nav.bukhara">Bukhara</a></li>
+              <li><a href="#khiva" data-i18n="nav.khiva">Khiva</a></li>
+              <li><a href="#tashkent" data-i18n="nav.tashkent">Tashkent</a></li>
+              <li><a href="#khorezm" data-i18n="nav.khorezm">Khorezm</a></li>
+            </ul>
+          </li>
+          <li><a href="#nature" class="nav-link" data-i18n="nav.nature">Nature</a></li>
+          <li><a href="#culture" class="nav-link" data-i18n="nav.culture">Culture</a></li>
+          <li><a href="#cuisine" class="nav-link" data-i18n="nav.cuisine">Cuisine</a></li>
+          <li><a href="#gallery" class="nav-link" data-i18n="nav.gallery">Gallery</a></li>
+          <li><a href="#planner" class="nav-link nav-highlight" data-i18n="nav.planner">Travel Planner</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions: Favorites + Language Selector + Mobile Toggle -->
+      <div class="nav-actions">
+        <button type="button" class="fav-nav-btn" id="headerFavBtn" aria-label="View saved destinations">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="fav-badge" id="favCountBadge">0</span>
+        </button>
+
+        <!-- Three-Language Switcher -->
+        <div class="lang-switcher" id="langSwitcher">
+          <button type="button" class="lang-current" id="langToggleBtn" aria-haspopup="listbox" aria-expanded="false">
+            <span class="lang-flag" id="currentLangFlag">🇬🇧</span>
+            <span class="lang-code" id="currentLangLabel">EN</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <ul class="lang-menu" id="langMenu" role="listbox" aria-label="Select Language">
+            <li>
+              <button type="button" class="lang-option active" data-lang="en" role="option" aria-selected="true">
+                <span>🇬🇧</span>
+                <span>English</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="lang-option" data-lang="ru" role="option" aria-selected="false">
+                <span>🇷🇺</span>
+                <span>Русский</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="lang-option" data-lang="uz" role="option" aria-selected="false">
+                <span>🇺🇿</span>
+                <span>O‘zbekcha</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-head">
+        <span class="brand-title">UZBEKISTAN</span>
+        <button type="button" class="mobile-close-btn" id="mobileCloseBtn" aria-label="Close Navigation Menu">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-link" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" class="mobile-link" data-i18n="nav.about">About</a></li>
+        <li><a href="#destinations" class="mobile-link" data-i18n="nav.destinations">Destinations</a></li>
+        <li><a href="#samarkand" class="mobile-link" data-i18n="nav.samarkand">Samarkand</a></li>
+        <li><a href="#bukhara" class="mobile-link" data-i18n="nav.bukhara">Bukhara</a></li>
+        <li><a href="#khiva" class="mobile-link" data-i18n="nav.khiva">Khiva</a></li>
+        <li><a href="#tashkent" class="mobile-link" data-i18n="nav.tashkent">Tashkent</a></li>
+        <li><a href="#khorezm" class="mobile-link" data-i18n="nav.khorezm">Khorezm</a></li>
+        <li><a href="#nature" class="mobile-link" data-i18n="nav.nature">Nature</a></li>
+        <li><a href="#culture" class="mobile-link" data-i18n="nav.culture">Culture</a></li>
+        <li><a href="#cuisine" class="mobile-link" data-i18n="nav.cuisine">Cuisine</a></li>
+        <li><a href="#gallery" class="mobile-link" data-i18n="nav.gallery">Gallery</a></li>
+        <li><a href="#planner" class="mobile-link" data-i18n="nav.planner">Travel Planner</a></li>
+        <li><a href="#contact" class="mobile-link" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="mobile-lang-bar">
+        <button type="button" class="mobile-lang-btn active" data-lang="en">🇬🇧 English</button>
+        <button type="button" class="mobile-lang-btn" data-lang="ru">🇷🇺 Русский</button>
+        <button type="button" class="mobile-lang-btn" data-lang="uz">🇺🇿 O‘zbekcha</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. HOME — CINEMATIC HERO FEATURING REGISTAN -->
+    <section id="home" class="hero-section">
+      <div class="hero-media">
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Registan_Samarkand_Uzbekistan.JPG?width=1800"
+          alt="Registan Square in Samarkand, Uzbekistan"
+          class="hero-bg-img"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-kicker fade-up">
+          <span class="kicker-line"></span>
+          <span data-i18n="hero.kicker">39°39'N 66°58'E • JEWEL OF CENTRAL ASIA</span>
+        </div>
+
+        <h1 class="hero-title fade-up" data-i18n="hero.title">
+          DISCOVER THE MAGIC OF UZBEKISTAN
+        </h1>
+
+        <p class="hero-subtitle fade-up" data-i18n="hero.subtitle">
+          A timeless journey through the heart of the Silk Road.
+        </p>
+
+        <div class="hero-cta-group fade-up">
+          <a href="#destinations" class="btn btn-primary" data-i18n="hero.ctaExplore">
+            EXPLORE DESTINATIONS
+          </a>
+          <a href="#planner" class="btn btn-outline-light" data-i18n="hero.ctaPlan">
+            PLAN YOUR JOURNEY
+          </a>
+        </div>
+      </div>
+
+      <!-- Editorial Hero Bottom Ribbon -->
+      <div class="hero-ribbon">
+        <div class="container hero-ribbon-inner">
+          <a href="#samarkand" class="ribbon-item">
+            <span class="ribbon-num">01</span>
+            <span class="ribbon-name" data-i18n="nav.samarkand">Samarkand</span>
+          </a>
+          <a href="#bukhara" class="ribbon-item">
+            <span class="ribbon-num">02</span>
+            <span class="ribbon-name" data-i18n="nav.bukhara">Bukhara</span>
+          </a>
+          <a href="#khiva" class="ribbon-item">
+            <span class="ribbon-num">03</span>
+            <span class="ribbon-name" data-i18n="nav.khiva">Khiva</span>
+          </a>
+          <a href="#tashkent" class="ribbon-item">
+            <span class="ribbon-num">04</span>
+            <span class="ribbon-name" data-i18n="nav.tashkent">Tashkent</span>
+          </a>
+          <a href="#khorezm" class="ribbon-item">
+            <span class="ribbon-num">05</span>
+            <span class="ribbon-name" data-i18n="nav.khorezm">Khorezm</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT UZBEKISTAN -->
+    <section id="about" class="section section-cream about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <span class="section-eyebrow" data-i18n="about.eyebrow">THE CROSSROADS OF EMPIRES</span>
+            <h2 class="section-title" data-i18n="about.title">Where Azure Domes Meet Living Silk Road Legends</h2>
+            <p class="lead-paragraph" data-i18n="about.lead">
+              For over two millennia, Uzbekistan stood as the luminous intellectual and commercial heart of the Great Silk Road—where astronomers mapped the heavens, poets composed verses in marble courtyards, and caravans traded lapis lazuli, silk, and saffron.
+            </p>
+            <p class="body-paragraph" data-i18n="about.body">
+              Today, discerning travelers glide effortlessly between UNESCO-listed oasis cities aboard high-speed Afrosiyob trains, staying in restored 19th-century caravanserai boutique hotels, dining in candlelit courtyards, and exploring untouched Tien Shan alpine valleys and ancient Kyzylkum desert citadels.
+            </p>
+
+            <div class="about-stats">
+              <div class="stat-box">
+                <span class="stat-number">2,750+</span>
+                <span class="stat-label" data-i18n="about.stat1">Years of Recorded History</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number">7</span>
+                <span class="stat-label" data-i18n="about.stat2">UNESCO Heritage Inscriptions</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number">300+</span>
+                <span class="stat-label" data-i18n="about.stat3">Days of Golden Sunshine</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-visuals reveal">
+            <div class="editorial-frame-main">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Shah-i_Zinda_mausoleums_and_domes_in_Samarkand.jpg?width=1200"
+                alt="Turquoise tilework and domes of Shah-i-Zinda"
+                loading="lazy"
+              />
+            </div>
+            <div class="editorial-frame-inset">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Woman_in_traditional_Uzbek_long_adras_dress_(Po-i-Kalyan_complex,_2025_Buhara).jpg?width=900"
+                alt="Traditional Uzbek silk adras attire in Bukhara"
+                loading="lazy"
+              />
+              <span class="inset-caption" data-i18n="about.caption">Hand-woven Margilan Silk &amp; Bukhara Architecture</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. DESTINATIONS — INTERACTIVE FILTERABLE DIRECTORY (14 CARDS) -->
+    <section id="destinations" class="section section-beige destinations-section">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow" data-i18n="dest.eyebrow">CURATED PORTFOLIO</span>
+          <h2 class="section-title" data-i18n="dest.title">Iconic Destinations Across Uzbekistan</h2>
+          <p class="section-subtitle" data-i18n="dest.subtitle">
+            Explore fourteen extraordinary landmarks—from Timurid architectural masterpieces to ancient desert fortresses and emerald mountain lakes.
+          </p>
+        </div>
+
+        <!-- Search, Category Filters & Favorites Bar -->
+        <div class="dest-controls reveal">
+          <div class="search-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="destSearchInput"
+              placeholder="Search destinations, cities, or landmarks..."
+              data-i18n-placeholder="dest.searchPlaceholder"
+              aria-label="Search destinations"
+            />
+          </div>
+
+          <div class="filter-pills" role="tablist" aria-label="Destination categories">
+            <button type="button" class="filter-pill active" data-category="all" data-i18n="dest.catAll">All (14)</button>
+            <button type="button" class="filter-pill" data-category="unesco" data-i18n="dest.catUnesco">UNESCO Cities</button>
+            <button type="button" class="filter-pill" data-category="fortresses" data-i18n="dest.catFortresses">Ancient Fortresses</button>
+            <button type="button" class="filter-pill" data-category="nature" data-i18n="dest.catNature">Alpine &amp; Nature</button>
+            <button type="button" class="filter-pill" data-category="modern" data-i18n="dest.catModern">Bazaars &amp; Capital</button>
+            <button type="button" class="filter-pill fav-filter-pill" id="favFilterBtn" data-category="favorites">
+              <span>♥</span>
+              <span data-i18n="dest.catFavorites">Saved Favorites</span>
+              <span id="favFilterCount">(0)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Cards Container -->
+        <div class="destinations-grid" id="destinationsGrid"></div>
+
+        <!-- Empty Search/Favorites State -->
+        <div class="empty-state hidden" id="destEmptyState">
+          <p data-i18n="dest.emptyText">No destinations match your current filter or saved favorites list.</p>
+          <button type="button" class="btn btn-primary" id="resetDestFiltersBtn" data-i18n="dest.resetBtn">
+            SHOW ALL DESTINATIONS
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SAMARKAND — JEWEL OF THE EAST -->
+    <section id="samarkand" class="section section-navy city-section">
+      <div class="container">
+        <div class="city-hero-header reveal">
+          <div>
+            <span class="section-eyebrow turquoise" data-i18n="samarkand.eyebrow">CHAPTER I • TIMURID CAPITAL</span>
+            <h2 class="section-title light" data-i18n="samarkand.title">Samarkand: Mirror of the World</h2>
+          </div>
+          <p class="city-intro-text" data-i18n="samarkand.intro">
+            Crowned by Amir Timur in the 14th century as the dazzling capital of his empire, Samarkand radiates cobalt-blue majesty, monumental calligraphy, and celestial symmetry.
+          </p>
+        </div>
+
+        <div class="monuments-trio">
+          <!-- Registan -->
+          <article class="monument-card reveal">
+            <div class="monument-img-wrap">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Registan_01.jpg?width=1200"
+                alt="Registan Square Madrasahs in Samarkand"
+                loading="lazy"
+              />
+              <span class="monument-era">1417 – 1660</span>
+            </div>
+            <div class="monument-body">
+              <h3 data-i18n="samarkand.m1Title">Registan Square</h3>
+              <p data-i18n="samarkand.m1Desc">
+                An ensemble of three monumental madrasahs—Ulugh Beg, Sher-Dor, and Tilya-Kori—framing the most celebrated public plaza in the Islamic world with gold-leaf domes and roaring mosaic tigers.
+              </p>
+            </div>
+          </article>
+
+          <!-- Shah-i-Zinda -->
+          <article class="monument-card reveal">
+            <div class="monument-img-wrap">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Shah-i-Zinda.jpg?width=1200"
+                alt="Shah-i-Zinda Avenue of Mausoleums"
+                loading="lazy"
+              />
+              <span class="monument-era">11th – 15th C.</span>
+            </div>
+            <div class="monument-body">
+              <h3 data-i18n="samarkand.m2Title">Shah-i-Zinda Necropolis</h3>
+              <p data-i18n="samarkand.m2Desc">
+                An intimate, ascending avenue of royal mausoleums clad in the richest spectrum of turquoise majolica, carved terracotta, and starry geometric tilework ever assembled.
+              </p>
+            </div>
+          </article>
+
+          <!-- Gur-e-Amir -->
+          <article class="monument-card reveal">
+            <div class="monument-img-wrap">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Gur-e_Amir_-_tomb_of_Tamerlane.jpg?width=1200"
+                alt="Gur-e-Amir Mausoleum in Samarkand"
+                loading="lazy"
+              />
+              <span class="monument-era">1403 – 1404</span>
+            </div>
+            <div class="monument-body">
+              <h3 data-i18n="samarkand.m3Title">Gur-e-Amir Mausoleum</h3>
+              <p data-i18n="samarkand.m3Desc">
+                The fluted azure dome resting place of Amir Timur and astronomer-king Ulugh Beg—an architectural masterpiece that directly inspired the Taj Mahal.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. BUKHARA — THE NOBLE SANCTUARY -->
+    <section id="bukhara" class="section section-cream city-section">
+      <div class="container">
+        <div class="city-split-layout reveal">
+          <div class="city-split-copy">
+            <span class="section-eyebrow" data-i18n="bukhara.eyebrow">CHAPTER II • BUKHORO-I SHARIF</span>
+            <h2 class="section-title" data-i18n="bukhara.title">Bukhara: Two Millennia of Sacred Oasis Calm</h2>
+            <p class="body-paragraph" data-i18n="bukhara.intro">
+              With over 140 protected architectural monuments within walking distance, Bukhara feels untouched by time—a labyrinth of domed trading bazaars, mulberry-shaded stone pools, and soaring baked-brick minarets.
+            </p>
+
+            <div class="landmark-list">
+              <div class="landmark-item">
+                <span class="landmark-index">01</span>
+                <div>
+                  <h3 data-i18n="bukhara.m1Title">Poi Kalyan Ensemble</h3>
+                  <p data-i18n="bukhara.m1Desc">Anchored by the 47-meter Kalyan Minaret (1127)—so breathtaking it spared the tower from Genghis Khan—flanked by the grand Kalyan Mosque and Mir-i-Arab Madrasah.</p>
+                </div>
+              </div>
+
+              <div class="landmark-item">
+                <span class="landmark-index">02</span>
+                <div>
+                  <h3 data-i18n="bukhara.m2Title">The Ark Fortress</h3>
+                  <p data-i18n="bukhara.m2Desc">A colossal 5th-century royal citadel rising above Registan Square in Bukhara, serving as the fortified residence of Bukharan Emirs for over fifteen centuries.</p>
+                </div>
+              </div>
+
+              <div class="landmark-item">
+                <span class="landmark-index">03</span>
+                <div>
+                  <h3 data-i18n="bukhara.m3Title">Lyabi-Hauz Plaza</h3>
+                  <p data-i18n="bukhara.m3Desc">Bukhara’s serene social heart: a 17th-century stone reservoir framed by ancient mulberry trees, Nadir Divan-Begi Madrasah, and open-air tea pavilions.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="city-split-gallery">
+            <div class="split-img-large">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Po-i-Kalyan_in_Bukhara.jpg?width=1200"
+                alt="Poi Kalyan Minaret and Mosque in Bukhara"
+                loading="lazy"
+              />
+            </div>
+            <div class="split-img-row">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Ark_of_Bukhara_(%D0%A6%D0%B8%D1%82%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C_%D0%90%D1%80%D0%BA._Buxoro_arki).jpg?width=900"
+                alt="Ark Fortress Entrance in Bukhara"
+                loading="lazy"
+              />
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Po-i-Kalyan_Courtyard.jpg?width=900"
+                alt="Historic Courtyard in Bukhara"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. KHIVA — THE WALLED JEWEL -->
+    <section id="khiva" class="section section-beige city-section">
+      <div class="container">
+        <div class="city-hero-header reveal">
+          <div>
+            <span class="section-eyebrow" data-i18n="khiva.eyebrow">CHAPTER III • LIVING OPEN-AIR MUSEUM</span>
+            <h2 class="section-title" data-i18n="khiva.title">Khiva: The Walled Mirage of Itchan Kala</h2>
+          </div>
+          <p class="city-intro-text dark" data-i18n="khiva.intro">
+            Encircled by ten-meter crenellated mud-brick ramparts, Khiva’s inner city was Uzbekistan’s very first UNESCO World Heritage Site—a golden fairytale of carved elm pillars and emerald majolica.
+          </p>
+        </div>
+
+        <div class="monuments-trio">
+          <article class="monument-card light-card reveal">
+            <div class="monument-img-wrap">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/The_walled_Itchan_Kala.jpg?width=1200"
+                alt="Walled Inner City of Itchan Kala in Khiva"
+                loading="lazy"
+              />
+              <span class="monument-era">UNESCO 1990</span>
+            </div>
+            <div class="monument-body">
+              <h3 data-i18n="khiva.m1Title">Itchan Kala Inner Fortress</h3>
+              <p data-i18n="khiva.m1Desc">
+                A perfectly preserved medieval Silk Road town housing over 50 historic monuments, 250 traditional courtyard homes, and the forest-like 213-column Juma Mosque.
+              </p>
+            </div>
+          </article>
+
+          <article class="monument-card light-card reveal">
+            <div class="monument-img-wrap">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Kalta_Minor_Khiva_2012.jpg?width=1200"
+                alt="Turquoise Kalta Minor Minaret in Khiva"
+                loading="lazy"
+              />
+              <span class="monument-era">1851 – 1855</span>
+            </div>
+            <div class="monument-body">
+              <h3 data-i18n="khiva.m2Title">Kalta Minor Minaret</h3>
+              <p data-i18n="khiva.m2Desc">
+                Khiva’s unmistakable turquoise jewel: an extraordinarily wide, unfinished minaret wrapped entirely in glazed cerulean, emerald, and white ceramic bands.
+              </p>
+            </div>
+          </article>
+
+          <article class="monument-card light-card reveal">
+            <div class="monument-img-wrap">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/View_over_Itchan_Kala_with_Kalta_Minor.jpg?width=1200"
+                alt="Kunya-Ark Citadel Panorama over Khiva"
+                loading="lazy"
+              />
+              <span class="monument-era">17th Century</span>
+            </div>
+            <div class="monument-body">
+              <h3 data-i18n="khiva.m3Title">Kunya-Ark Citadel</h3>
+              <p data-i18n="khiva.m3Desc">
+                The private royal fortress of the Khiva Khans featuring tiled reception ayvans, a mint, and the Ak-Sheikh-Bobo watchtower offering sunset panoramas over the entire oasis.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TASHKENT — COSMOPOLITAN CAPITAL -->
+    <section id="tashkent" class="section section-cream city-section">
+      <div class="container">
+        <div class="city-split-layout reverse reveal">
+          <div class="city-split-copy">
+            <span class="section-eyebrow" data-i18n="tashkent.eyebrow">CHAPTER IV • MODERN SILK ROAD METROPOLIS</span>
+            <h2 class="section-title" data-i18n="tashkent.title">Tashkent: Leafy Boulevards &amp; Subterranean Palaces</h2>
+            <p class="body-paragraph" data-i18n="tashkent.intro">
+              Central Asia’s vibrant cultural capital seamlessly pairs centuries-old domed bazaars and Islamic manuscripts with wide plane-tree avenues, contemporary art galleries, and world-famous metro stations.
+            </p>
+
+            <div class="landmark-list">
+              <div class="landmark-item">
+                <span class="landmark-index">01</span>
+                <div>
+                  <h3 data-i18n="tashkent.m1Title">Chorsu Bazaar</h3>
+                  <p data-i18n="tashkent.m1Desc">Beneath a monumental turquoise geodesic dome, centuries of Silk Road commerce thrive with pyramids of saffron, dried figs, warm non flatbreads, and hand-forged knives.</p>
+                </div>
+              </div>
+
+              <div class="landmark-item">
+                <span class="landmark-index">02</span>
+                <div>
+                  <h3 data-i18n="tashkent.m2Title">Tashkent Metro Art Palaces</h3>
+                  <p data-i18n="tashkent.m2Desc">Central Asia’s first underground railway doubles as an architectural gallery—adorned with chandeliers, Alisher Navoi ceramic reliefs, and cosmonaut-inspired marble halls.</p>
+                </div>
+              </div>
+
+              <div class="landmark-item">
+                <span class="landmark-index">03</span>
+                <div>
+                  <h3 data-i18n="tashkent.m3Title">Amir Timur Square</h3>
+                  <p data-i18n="tashkent.m3Desc">The grand ceremonial heart of modern Tashkent, centered around the bronze equestrian monument of Amir Timur and surrounded by fountains, gardens, and historic landmarks.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="city-split-gallery">
+            <div class="split-img-large">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Toshkent_station_of_Tashkent_metro_on_Uzbekistan_Line_in_Tashkent_Uzbekistan.jpg?width=1200"
+                alt="Ornate Interior of Tashkent Metro Station"
+                loading="lazy"
+              />
+            </div>
+            <div class="split-img-row">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Equestrian_statue_of_Timur_in_Tashkent.jpg?width=900"
+                alt="Amir Timur Square in Tashkent"
+                loading="lazy"
+              />
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Surat_Toshkent_Mexmonxonalar_Chorsu_2005.jpg?width=900"
+                alt="Chorsu District in Tashkent"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. KHOREZM — ANCIENT DESERT CITADELS -->
+    <section id="khorezm" class="section section-navy khorezm-section">
+      <div class="container">
+        <div class="khorezm-grid reveal">
+          <div class="khorezm-copy">
+            <span class="section-eyebrow turquoise" data-i18n="khorezm.eyebrow">CHAPTER V • GOLDEN RING OF ANCIENT FORTRESSES</span>
+            <h2 class="section-title light" data-i18n="khorezm.title">Khorezm: Sand-Swept Citadels of Antiquity</h2>
+            <p class="city-intro-text" data-i18n="khorezm.intro">
+              Long before the Islamic Renaissance, the fertile Amu Darya delta birthed the legendary civilization of Khorezm—guarded by dozens of monumental mud-brick desert fortresses rising dramatically out of the Kyzylkum sands.
+            </p>
+
+            <div class="khorezm-cards">
+              <div class="khorezm-feature">
+                <h3 data-i18n="khorezm.f1Title">Ayaz-Kala Fortress (4th–2nd Century BCE)</h3>
+                <p data-i18n="khorezm.f1Desc">
+                  Perched atop a windswept flat-topped mesa overlooking the red desert and Sultan Uizdag hills, Ayaz-Kala offers unforgettable stargazing and nomadic yurt stays beside ancient ramparts.
+                </p>
+              </div>
+              <div class="khorezm-feature">
+                <h3 data-i18n="khorezm.f2Title">Toprak-Kala Royal Palace (1st–5th Century CE)</h3>
+                <p data-i18n="khorezm.f2Desc">
+                  Once the high-walled capital of the Afrighid Khorezmian kings, famed for its Hall of Kings, fire temple sanctuaries, and extraordinary ancient mural fragments.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="khorezm-visuals">
+            <figure class="khorezm-figure">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Ayaz-Kala_01.jpg?width=1200"
+                alt="Ayaz-Kala Desert Fortress in Khorezm"
+                loading="lazy"
+              />
+              <figcaption data-i18n="khorezm.cap1">Ayaz-Kala Citadel overlooking the Kyzylkum Desert</figcaption>
+            </figure>
+            <figure class="khorezm-figure">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Toprak-Kala_01.jpg?width=1200"
+                alt="Toprak-Kala Royal Fortress Ruins"
+                loading="lazy"
+              />
+              <figcaption data-i18n="khorezm.cap2">Toprak-Kala — Royal Capital of Ancient Khorezm</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. NATURE — MOUNTAINS, LAKES & ECO-SANCTUARIES -->
+    <section id="nature" class="section section-cream nature-section">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow" data-i18n="nature.eyebrow">ALPINE PEAKS &amp; EMERALD RESERVOIRS</span>
+          <h2 class="section-title" data-i18n="nature.title">Untamed Natural Sanctuaries</h2>
+          <p class="section-subtitle" data-i18n="nature.subtitle">
+            Beyond its architectural marvels lies a dramatic landscape of snow-crowned Tien Shan ridges, turquoise alpine lakes, juniper forests, and starlit mountain villages.
+          </p>
+        </div>
+
+        <div class="nature-grid">
+          <article class="nature-card reveal">
+            <div class="nature-img">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Greater_Chimgan_Mountain.JPG?width=1100"
+                alt="Greater Chimgan Peak in Uzbekistan"
+                loading="lazy"
+              />
+              <span class="nature-alt">3,309 M</span>
+            </div>
+            <div class="nature-content">
+              <h3 data-i18n="nature.n1Title">Chimgan Mountains</h3>
+              <p data-i18n="nature.n1Desc">
+                Rising majestically in the Western Tien Shan just 85 km from Tashkent, Greater Chimgan offers summer wildflower trekking, paragliding, and crisp winter alpine skiing.
+              </p>
+            </div>
+          </article>
+
+          <article class="nature-card reveal">
+            <div class="nature-img">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Uzbekistan_Chimgan_Mountains.jpg?width=1100"
+                alt="Turquoise Waters of Charvak Reservoir"
+                loading="lazy"
+              />
+              <span class="nature-alt">UGAM-CHATKAL</span>
+            </div>
+            <div class="nature-content">
+              <h3 data-i18n="nature.n2Title">Charvak Reservoir</h3>
+              <p data-i18n="nature.n2Desc">
+                A dazzling jewel-toned alpine lake fed by three glacial rivers, framed by steep terraced peaks, lakeside resorts, and panoramic scenic drives.
+              </p>
+            </div>
+          </article>
+
+          <article class="nature-card reveal">
+            <div class="nature-img">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Greater_Chimgan_Mountain.JPG?width=1100"
+                alt="Zaamin Juniper Highlands"
+                loading="lazy"
+              />
+              <span class="nature-alt">2,500 M</span>
+            </div>
+            <div class="nature-content">
+              <h3 data-i18n="nature.n3Title">Zaamin National Park</h3>
+              <p data-i18n="nature.n3Desc">
+                Celebrated as “Uzbek Switzerland,” Zaamin enchants visitors with centuries-old aromatic archa (juniper) forests, red sandstone canyons, and pure mountain air.
+              </p>
+            </div>
+          </article>
+
+          <article class="nature-card reveal">
+            <div class="nature-img">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Ayaz-Kala_01.jpg?width=1100"
+                alt="Nuratau Mountains & Steppe Horizon"
+                loading="lazy"
+              />
+              <span class="nature-alt">ECO-VILLAGES</span>
+            </div>
+            <div class="nature-content">
+              <h3 data-i18n="nature.n4Title">Nuratau Mountains</h3>
+              <p data-i18n="nature.n4Desc">
+                Nestled between the Kyzylkum Desert and Aydarkul Lake, Nuratau’s stone mountain villages offer authentic community-based stays, petroglyph hikes, and rare Severtzov sheep sightings.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CULTURE — TRADITIONS, CRAFTS, ATTIRE & HOSPITALITY -->
+    <section id="culture" class="section section-beige culture-section">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow" data-i18n="culture.eyebrow">INTANGIBLE HERITAGE</span>
+          <h2 class="section-title" data-i18n="culture.title">Living Traditions &amp; Artisan Mastery</h2>
+          <p class="section-subtitle" data-i18n="culture.subtitle">
+            In Uzbekistan, artistry is woven into daily life—from royal silk looms and azure ceramic kilns to the sacred ritual of welcoming every guest as a blessing.
+          </p>
+        </div>
+
+        <div class="culture-showcase">
+          <div class="culture-feature-banner reveal">
+            <img
+              src="https://i.pinimg.com/1200x/a3/a9/3f/a3a93f111658e79b9df7d84d09f01c97.jpg"
+              alt="Traditional Uzbek Musicians and Dancers in Khiva"
+              loading="lazy"
+            />
+            <div class="culture-banner-overlay">
+              <span class="banner-tag" data-i18n="culture.bannerTag">MEHMONDO‘STLIK • SACRED HOSPITALITY</span>
+              <h3 data-i18n="culture.bannerTitle">“A Guest Is Greater Than Your Father”</h3>
+              <p data-i18n="culture.bannerDesc">
+                Every arrival begins with a warm hand over the heart (“Assalomu alaykum”), freshly baked non bread broken by hand, and fragrant green tea poured thrice in cotton-flower porcelain piyola bowls.
+              </p>
+            </div>
+          </div>
+
+          <div class="culture-pillars">
+            <div class="pillar-card reveal">
+              <span class="pillar-num">I</span>
+              <h3 data-i18n="culture.c1Title">Artisan Guilds &amp; Crafts</h3>
+              <p data-i18n="culture.c1Desc">
+                Witness master potters in Rishtan glazing cobalt ceramics with natural mountain minerals, Margilan weavers dyeing cloud-like abrbandi ikat silk, and Bukharan artisans stitching 24-karat gold zardozi embroidery.
+              </p>
+            </div>
+
+            <div class="pillar-card reveal">
+              <span class="pillar-num">II</span>
+              <h3 data-i18n="culture.c2Title">National Attire &amp; Suzani</h3>
+              <p data-i18n="culture.c2Desc">
+                Vibrant striped bekasam and shimmering adras silk robes (chapan), hand-embroidered Chust skullcaps (tubeteika), and heirloom suzani tapestries blooming with pomegranates and solar medallions.
+              </p>
+            </div>
+
+            <div class="pillar-card reveal">
+              <span class="pillar-num">III</span>
+              <h3 data-i18n="culture.c3Title">Shashmaqom &amp; Festive Arts</h3>
+              <p data-i18n="culture.c3Desc">
+                UNESCO-recognized Shashmaqom classical court music, spirited Lazgi dances of Khorezm, and joyous Navruz spring celebrations bringing entire neighborhoods together around sunlit courtyards.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. UZBEK CUISINE — GASTRONOMY OF THE SILK ROAD -->
+    <section id="cuisine" class="section section-cream cuisine-section">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow" data-i18n="cuisine.eyebrow">CULINARY HERITAGE</span>
+          <h2 class="section-title" data-i18n="cuisine.title">The Royal Table of Uzbekistan</h2>
+          <p class="section-subtitle" data-i18n="cuisine.subtitle">
+            Slow-simmered over fruitwood embers, seasoned with mountain cumin and barberries, and shared around abundant dastarkhan tables.
+          </p>
+        </div>
+
+        <div class="cuisine-grid">
+          <article class="dish-card reveal">
+            <div class="dish-img">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Plov_Tashkent.jpg?width=1100"
+                alt="Traditional Uzbek Plov cooked in a kazan"
+                loading="lazy"
+              />
+            </div>
+            <div class="dish-body">
+              <span class="dish-tag" data-i18n="cuisine.d1Tag">UNESCO HERITAGE DISH</span>
+              <h3 data-i18n="cuisine.d1Title">Osh (Uzbek Plov)</h3>
+              <p data-i18n="cuisine.d1Desc">
+                The undisputed crown jewel of Uzbek gastronomy: fragrant Devzira or laser rice slow-cooked in a cast-iron kazan with tender lamb, golden yellow carrots, chickpeas, raisins, and whole garlic heads.
+              </p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-img">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Ouzb%C3%A9kistan-Samsas.jpg?width=1100"
+                alt="Golden Tandoor Samsa Pastries"
+                loading="lazy"
+              />
+            </div>
+            <div class="dish-body">
+              <span class="dish-tag" data-i18n="cuisine.d2Tag">CLAY TANDOOR PASTRY</span>
+              <h3 data-i18n="cuisine.d2Title">Tandoor Samsa</h3>
+              <p data-i18n="cuisine.d2Desc">
+                Flaky, sesame-crowned puff pastries baked directly against the searing clay walls of a traditional tandoor oven, filled with hand-minced spiced lamb, sweet onions, or seasonal pumpkin.
+              </p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-img">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Uzbek_lagman.jpg?width=1100"
+                alt="Hand-pulled Uzbek Lagman"
+                loading="lazy"
+              />
+            </div>
+            <div class="dish-body">
+              <span class="dish-tag" data-i18n="cuisine.d3Tag">HAND-PULLED ARTISTRY</span>
+              <h3 data-i18n="cuisine.d3Title">Uzbek Lagman</h3>
+              <p data-i18n="cuisine.d3Desc">
+                Long, elastic hand-stretched wheat noodles topped with a rich, aromatic stir-fry of seared beef, crisp bell peppers, tomatoes, radish, garlic shoots, and star anise.
+              </p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-img">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Plov_Tashkent.jpg?width=1100"
+                alt="Charcoal-grilled Uzbek Shashlik Skewers"
+                loading="lazy"
+              />
+            </div>
+            <div class="dish-body">
+              <span class="dish-tag" data-i18n="cuisine.d4Tag">SAXAUEL EMBER GRILL</span>
+              <h3 data-i18n="cuisine.d4Title">Charcoal Shashlik</h3>
+              <p data-i18n="cuisine.d4Desc">
+                Succulent skewers of coriander-marinated lamb, beef, or minced lyulya grilled over glowing desert saxaul embers and served with sumac-dusted sweet onion rings.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. GALLERY — INTERACTIVE LIGHTBOX ANTHOLOGY -->
+    <section id="gallery" class="section section-navy gallery-section">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow turquoise" data-i18n="gallery.eyebrow">VISUAL ANTHOLOGY</span>
+          <h2 class="section-title light" data-i18n="gallery.title">Captured Light Along the Silk Road</h2>
+          <p class="section-subtitle light" data-i18n="gallery.subtitle">
+            Click any photograph to inspect architectural details and landscapes in full-screen high resolution.
+          </p>
+        </div>
+
+        <div class="gallery-filters reveal">
+          <button type="button" class="gallery-tab active" data-gallery-filter="all" data-i18n="gallery.fAll">All Frames</button>
+          <button type="button" class="gallery-tab" data-gallery-filter="architecture" data-i18n="gallery.fArch">Architecture</button>
+          <button type="button" class="gallery-tab" data-gallery-filter="nature" data-i18n="gallery.fNat">Landscapes</button>
+          <button type="button" class="gallery-tab" data-gallery-filter="culture" data-i18n="gallery.fCul">Culture &amp; Cuisine</button>
+        </div>
+
+        <div class="gallery-masonry" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 13. TRAVEL PLANNER — BESPOKE INTERACTIVE ITINERARY GENERATOR -->
+    <section id="planner" class="section section-beige planner-section">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow" data-i18n="planner.eyebrow">BESPOKE EXPEDITION ATELIER</span>
+          <h2 class="section-title" data-i18n="planner.title">Design Your Personalized Uzbekistan Itinerary</h2>
+          <p class="section-subtitle" data-i18n="planner.subtitle">
+            Select your preferred cities, duration, and passions to generate a curated day-by-day Silk Road journey.
+          </p>
+        </div>
+
+        <div class="planner-wrapper reveal">
+          <form class="planner-form" id="tripPlannerForm">
+            <!-- Step 1: Select Destinations -->
+            <div class="planner-block">
+              <label class="planner-label">
+                <span class="step-num">01</span>
+                <span data-i18n="planner.step1">Choose Your Destinations</span>
+              </label>
+              <div class="chip-grid" id="plannerDestinations">
+                <label class="select-chip">
+                  <input type="checkbox" name="destinations" value="samarkand" checked />
+                  <span data-i18n="nav.samarkand">Samarkand</span>
+                </label>
+                <label class="select-chip">
+                  <input type="checkbox" name="destinations" value="bukhara" checked />
+                  <span data-i18n="nav.bukhara">Bukhara</span>
+                </label>
+                <label class="select-chip">
+                  <input type="checkbox" name="destinations" value="khiva" checked />
+                  <span data-i18n="nav.khiva">Khiva</span>
+                </label>
+                <label class="select-chip">
+                  <input type="checkbox" name="destinations" value="tashkent" checked />
+                  <span data-i18n="nav.tashkent">Tashkent</span>
+                </label>
+                <label class="select-chip">
+                  <input type="checkbox" name="destinations" value="khorezm" />
+                  <span data-i18n="nav.khorezm">Khorezm Fortresses</span>
+                </label>
+                <label class="select-chip">
+                  <input type="checkbox" name="destinations" value="chimgan" />
+                  <span data-i18n="planner.destChimgan">Chimgan &amp; Charvak</span>
+                </label>
+                <label class="select-chip">
+                  <input type="checkbox" name="destinations" value="zaamin" />
+                  <span data-i18n="planner.destZaamin">Zaamin &amp; Nuratau</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 2: Duration -->
+            <div class="planner-block">
+              <div class="duration-header">
+                <label for="tripDaysRange" class="planner-label">
+                  <span class="step-num">02</span>
+                  <span data-i18n="planner.step2">Number of Travel Days</span>
+                </label>
+                <span class="days-readout"><strong id="daysValueDisplay">7</strong> <span data-i18n="planner.daysUnit">Days</span></span>
+              </div>
+              <input type="range" id="tripDaysRange" min="3" max="14" value="7" class="luxury-slider" />
+              <div class="day-presets">
+                <button type="button" class="day-preset-btn" data-days="4">4 <span data-i18n="planner.daysUnit">Days</span></button>
+                <button type="button" class="day-preset-btn active" data-days="7">7 <span data-i18n="planner.daysUnit">Days</span></button>
+                <button type="button" class="day-preset-btn" data-days="10">10 <span data-i18n="planner.daysUnit">Days</span></button>
+                <button type="button" class="day-preset-btn" data-days="14">14 <span data-i18n="planner.daysUnit">Days</span></button>
+              </div>
+            </div>
+
+            <!-- Step 3: Travel Style & Focus -->
+            <div class="planner-block">
+              <label class="planner-label">
+                <span class="step-num">03</span>
+                <span data-i18n="planner.step3">Primary Journey Focus</span>
+              </label>
+              <div class="style-radio-grid">
+                <label class="style-card-option">
+                  <input type="radio" name="travelStyle" value="cultural" checked />
+                  <div class="style-card-inner">
+                    <strong data-i18n="planner.styleCultural">Cultural &amp; Historical</strong>
+                    <span data-i18n="planner.styleCulturalSub">Timurid monuments, scholar tours &amp; sacred architecture</span>
+                  </div>
+                </label>
+                <label class="style-card-option">
+                  <input type="radio" name="travelStyle" value="adventure" />
+                  <div class="style-card-inner">
+                    <strong data-i18n="planner.styleAdventure">Nature &amp; Adventure</strong>
+                    <span data-i18n="planner.styleAdventureSub">Tien Shan peaks, desert yurts &amp; alpine lakes</span>
+                  </div>
+                </label>
+                <label class="style-card-option">
+                  <input type="radio" name="travelStyle" value="culinary" />
+                  <div class="style-card-inner">
+                    <strong data-i18n="planner.styleCulinary">Culinary &amp; Artisan</strong>
+                    <span data-i18n="planner.styleCulinarySub">Master plov feasts, silk weaving &amp; ceramic studios</span>
+                  </div>
+                </label>
+                <label class="style-card-option">
+                  <input type="radio" name="travelStyle" value="grand" />
+                  <div class="style-card-inner">
+                    <strong data-i18n="planner.styleGrand">Grand Silk Road Luxury</strong>
+                    <span data-i18n="planner.styleGrandSub">Balanced royal cities, nature escapes &amp; VIP rail</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 4: Special Interests -->
+            <div class="planner-block">
+              <label class="planner-label">
+                <span class="step-num">04</span>
+                <span data-i18n="planner.step4">Curated Experiences</span>
+              </label>
+              <div class="chip-grid" id="plannerInterests">
+                <label class="select-chip">
+                  <input type="checkbox" name="interests" value="architecture" checked />
+                  <span data-i18n="planner.intArch">UNESCO Monuments</span>
+                </label>
+                <label class="select-chip">
+                  <input type="checkbox" name="interests" value="crafts" checked />
+                  <span data-i18n="planner.intCrafts">Silk &amp; Ceramic Workshops</span>
+                </label>
+                <label class="select-chip">
+                  <input type="checkbox" name="interests" value="gastronomy" checked />
+                  <span data-i18n="planner.intFood">Private Culinary &amp; Bazaars</span>
+                </label>
+                <label class="select-chip">
+                  <input type="checkbox" name="interests" value="nature" />
+                  <span data-i18n="planner.intNature">Mountain &amp; Lake Excursions</span>
+                </label>
+                <label class="select-chip">
+                  <input type="checkbox" name="interests" value="desert" />
+                  <span data-i18n="planner.intDesert">Desert Fortresses &amp; Stargazing</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="planner-submit-row">
+              <button type="submit" class="btn btn-primary btn-lg" id="generateTripBtn" data-i18n="planner.generateBtn">
+                GENERATE MY TRIP
+              </button>
+            </div>
+          </form>
+
+          <!-- Generated Itinerary Output -->
+          <div class="itinerary-output" id="itineraryOutput" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. CONTACT — PRIVATE CONCIERGE INQUIRY -->
+    <section id="contact" class="section section-cream contact-section">
+      <div class="container">
+        <div class="contact-grid reveal">
+          <div class="contact-info">
+            <span class="section-eyebrow" data-i18n="contact.eyebrow">PRIVATE TRAVEL CONCIERGE</span>
+            <h2 class="section-title" data-i18n="contact.title">Begin Your Silk Road Conversation</h2>
+            <p class="body-paragraph" data-i18n="contact.subtitle">
+              Whether you envision a private architectural expedition through Samarkand and Bukhara, a luxury Afrosiyob rail journey, or a bespoke family adventure, our Tashkent travel specialists reply within 24 hours.
+            </p>
+
+            <div class="concierge-details">
+              <div class="concierge-item">
+                <span class="concierge-label" data-i18n="contact.officeLabel">TASHKENT ATELIER</span>
+                <p data-i18n="contact.officeAddr">14 Amir Timur Avenue, Yunusabad District, Tashkent 100000, Uzbekistan</p>
+              </div>
+              <div class="concierge-item">
+                <span class="concierge-label" data-i18n="contact.directLabel">DIRECT CONCIERGE</span>
+                <p>concierge@discover-uzbekistan.uz • +998 (71) 200-88-99</p>
+              </div>
+              <div class="concierge-item">
+                <span class="concierge-label" data-i18n="contact.hoursLabel">CONSULTATION HOURS</span>
+                <p data-i18n="contact.hoursVal">Monday – Saturday, 09:00 – 20:00 (UZT / UTC+5)</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form-card" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName" data-i18n="contact.nameLabel">Full Name *</label>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="name"
+                  placeholder="Elena Rostova"
+                  data-i18n-placeholder="contact.namePlaceholder"
+                  required
+                />
+                <span class="field-error" id="errorName"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail" data-i18n="contact.emailLabel">Email Address *</label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  placeholder="elena@example.com"
+                  data-i18n-placeholder="contact.emailPlaceholder"
+                  required
+                />
+                <span class="field-error" id="errorEmail"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactSeason" data-i18n="contact.seasonLabel">Preferred Travel Month</label>
+                <select id="contactSeason" name="season">
+                  <option value="spring" data-i18n="contact.optSpring">Spring (March – May • Navruz &amp; Blossoms)</option>
+                  <option value="summer" data-i18n="contact.optSummer">Summer (June – August • Alpine Peaks)</option>
+                  <option value="autumn" selected data-i18n="contact.optAutumn">Autumn (September – November • Harvest &amp; Silk)</option>
+                  <option value="winter" data-i18n="contact.optWinter">Winter (December – February • Quiet Monuments)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contactGuests" data-i18n="contact.guestsLabel">Number of Travelers</label>
+                <select id="contactGuests" name="guests">
+                  <option value="1" data-i18n="contact.optSolo">1 Solo Traveler</option>
+                  <option value="2" selected data-i18n="contact.optCouple">2 Travelers (Couple / Duo)</option>
+                  <option value="4" data-i18n="contact.optFamily">3–5 Travelers (Family / Friends)</option>
+                  <option value="6+" data-i18n="contact.optGroup">6+ Private Group</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage" data-i18n="contact.msgLabel">Your Travel Vision *</label>
+              <textarea
+                id="contactMessage"
+                name="message"
+                rows="4"
+                placeholder="Tell us about your dream cities, special interests, or preferred travel pace..."
+                data-i18n-placeholder="contact.msgPlaceholder"
+                required
+              ></textarea>
+              <span class="field-error" id="errorMessage"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" data-i18n="contact.submitBtn">
+              SEND TRAVEL INQUIRY
+            </button>
+
+            <div class="form-success-banner hidden" id="contactSuccessBanner" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LUXURY FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand-col">
+        <a href="#home" class="brand-logo footer-logo">
+          <svg class="brand-emblem" viewBox="0 0 48 48" width="38" height="38" aria-hidden="true">
+            <polygon points="24,2 40,8 46,24 40,40 24,46 8,40 2,24 8,8" fill="none" stroke="currentColor" stroke-width="1.8" />
+            <polygon points="24,7 36,12 41,24 36,36 24,41 12,36 7,24 12,12" fill="none" stroke="#16A3B0" stroke-width="1.4" />
+            <circle cx="24" cy="24" r="5" fill="#C59B47" />
+          </svg>
+          <div class="brand-text">
+            <span class="brand-title">UZBEKISTAN</span>
+            <span class="brand-sub" data-i18n="brand.sub">SILK ROAD ATELIER</span>
+          </div>
+        </a>
+        <p class="footer-editorial" data-i18n="footer.about">
+          An international luxury travel publication and bespoke journey atelier dedicated to the architectural splendor, living craftsmanship, and warm hospitality of Uzbekistan.
+        </p>
+        <div class="social-links">
+          <a href="#contact" aria-label="Instagram" class="social-link">IG</a>
+          <a href="#contact" aria-label="YouTube" class="social-link">YT</a>
+          <a href="#contact" aria-label="Telegram" class="social-link">TG</a>
+          <a href="#contact" aria-label="Pinterest" class="social-link">PI</a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer.colExplore">Explore</h4>
+        <ul>
+          <li><a href="#about" data-i18n="nav.about">About Uzbekistan</a></li>
+          <li><a href="#destinations" data-i18n="nav.destinations">Destinations</a></li>
+          <li><a href="#nature" data-i18n="nav.nature">Nature &amp; Mountains</a></li>
+          <li><a href="#culture" data-i18n="nav.culture">Culture &amp; Crafts</a></li>
+          <li><a href="#cuisine" data-i18n="nav.cuisine">Uzbek Cuisine</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer.colCities">Royal Cities</h4>
+        <ul>
+          <li><a href="#samarkand" data-i18n="nav.samarkand">Samarkand</a></li>
+          <li><a href="#bukhara" data-i18n="nav.bukhara">Bukhara</a></li>
+          <li><a href="#khiva" data-i18n="nav.khiva">Khiva</a></li>
+          <li><a href="#tashkent" data-i18n="nav.tashkent">Tashkent</a></li>
+          <li><a href="#khorezm" data-i18n="nav.khorezm">Khorezm</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter-col">
+        <h4 data-i18n="footer.newsTitle">Silk Road Dispatch</h4>
+        <p data-i18n="footer.newsDesc">
+          Receive seasonal travel notes, private palace openings, and curated cultural itineraries.
+        </p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <input
+            type="email"
+            id="newsletterEmail"
+            placeholder="Your email address"
+            data-i18n-placeholder="footer.newsPlaceholder"
+            aria-label="Newsletter email address"
+            required
+          />
+          <button type="submit" class="btn btn-primary" data-i18n="footer.newsBtn">SUBSCRIBE</button>
+        </form>
+        <p class="newsletter-feedback" id="newsletterFeedback"></p>
+      </div>
+    </div>
+
+    <div class="container footer-meta-bar">
+      <span data-i18n="footer.rights">© 2026 Discover Uzbekistan Silk Road Atelier. All rights reserved.</span>
+      <span data-i18n="footer.tagline">Crafted for discerning travelers worldwide.</span>
+    </div>
+
+    <!-- MONUMENTAL SIGNATURE AT THE VERY BOTTOM -->
+    <div class="footer-signature-band">
+      <div class="container">
+       <p> MADE BY SHERALI</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DESTINATION DETAIL MODAL -->
+  <div class="modal-backdrop hidden" id="destinationModal" role="dialog" aria-modal="true" aria-labelledby="modalDestTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close-btn" id="closeDestModalBtn" aria-label="Close destination details">&times;</button>
+      <div class="modal-media">
+        <img id="modalDestImg" src="" alt="" />
+        <span class="modal-cat-badge" id="modalDestCategory"></span>
+      </div>
+      <div class="modal-body">
+        <div class="modal-location" id="modalDestLocation"></div>
+        <h3 class="modal-title" id="modalDestTitle"></h3>
+        <p class="modal-desc" id="modalDestDesc"></p>
+
+        <div class="modal-specs">
+          <div class="modal-spec-item">
+            <span class="spec-label" data-i18n="modal.bestTime">BEST SEASON</span>
+            <strong id="modalDestSeason"></strong>
+          </div>
+          <div class="modal-spec-item">
+            <span class="spec-label" data-i18n="modal.duration">RECOMMENDED STAY</span>
+            <strong id="modalDestDuration"></strong>
+          </div>
+          <div class="modal-spec-item">
+            <span class="spec-label" data-i18n="modal.highlight">SIGNATURE HIGHLIGHT</span>
+            <strong id="modalDestHighlight"></strong>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" id="modalAddPlannerBtn" data-i18n="modal.addToPlan">
+            ADD TO TRAVEL PLANNER
+          </button>
+          <button type="button" class="btn btn-outline-dark" id="modalFavToggleBtn"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALLERY LIGHTBOX MODAL -->
+  <div class="lightbox-backdrop hidden" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Photo Lightbox">
+    <button type="button" class="lightbox-close" id="lightboxCloseBtn" aria-label="Close Lightbox">&times;</button>
+    <button type="button" class="lightbox-nav prev" id="lightboxPrevBtn" aria-label="Previous Photograph">&#10094;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption class="lightbox-caption">
+        <span id="lightboxTitle"></span>
+        <span id="lightboxCounter"></span>
+      </figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav next" id="lightboxNextBtn" aria-label="Next Photograph">&#10095;</button>
+  </div>
+
+  <!-- Floating Back-To-Top Button -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
